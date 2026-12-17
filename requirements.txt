@@ -1,4 +1,4 @@
-Django==1.8.14
+Django==5.2.20
 Pillow==2.6.1
 Unipath==1.1
 coverage==3.6
